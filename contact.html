@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Hay Hill Advisors</title>
+  <meta name="description" content="Schedule a consultation or reach out with any questions about clinical research compliance and revenue-cycle advisory.">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo"><img src="img/logo-horizontal-light.svg" alt="Hay Hill Advisors" class="logo-img"></a>
+      <button class="menu-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+      <nav class="nav-links" role="navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="people.html">People</a>
+        <a href="publications.html">Publications &amp; Events</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero hero--interior">
+    <div class="hero__bg" style="background-image: url('img/hero-contact.jpg');"></div>
+    <div class="hero__overlay hero__overlay--charcoal"></div>
+    <div class="hero__texture"></div>
+    <div class="container hero__content">
+      <hr class="gold-rule hero__rule">
+      <h1>Contact Us</h1>
+      <p>Schedule a consultation or reach out with any questions.</p>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container">
+      <div class="contact-layout">
+
+        <div class="reveal">
+          <h3 class="form-heading">Send Us a Message</h3>
+          <hr class="gold-rule" style="margin-bottom: 2rem;">
+
+          <!--
+            FORMSPREE SETUP:
+            1. Go to https://formspree.io and sign up with admin@hayhilladvisors.com
+            2. Create a new form
+            3. Copy your form ID (looks like: f/xABcDeFg)
+            4. Replace YOUR_FORM_ID below with your actual ID
+          -->
+          <form id="contact-form" action="https://formspree.io/f/xpqjbzqe" method="POST">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="first-name">First Name</label>
+                <input type="text" id="first-name" name="first_name" placeholder="Jane" required autocomplete="given-name">
+              </div>
+              <div class="form-group">
+                <label for="last-name">Last Name</label>
+                <input type="text" id="last-name" name="last_name" placeholder="Doe" required autocomplete="family-name">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="jane.doe@hospital.org" required autocomplete="email">
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567" autocomplete="tel">
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" required placeholder="Tell us about your research program and how we can help..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          </form>
+        </div>
+
+        <div class="contact-sidebar reveal reveal-delay-2">
+          <h3>Other Ways to Reach Us</h3>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <div class="contact-info-label">Email</div>
+              <div class="contact-info-value"><a href="mailto:admin@hayhilladvisors.com">admin@hayhilladvisors.com</a></div>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </div>
+            <div>
+              <div class="contact-info-label">LinkedIn</div>
+              <div class="contact-info-value"><a href="https://www.linkedin.com/company/hay-hill-advisors" target="_blank" rel="noopener">Follow us on LinkedIn</a></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo"><img src="img/logo-text-dark.svg" alt="Hay Hill Advisors" class="footer-logo-img"></div>
+          <p class="footer-disclaimer">Hay Hill Advisors is a consulting firm. Information provided is for operational guidance and does not constitute legal advice.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="people.html">Our Team</a></li>
+            <li><a href="publications.html">Publications &amp; Events</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="https://www.linkedin.com/company/hay-hill-advisors" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-divider"></div>
+      <div class="footer-bottom">&copy; 2026 W2020 LLC. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
